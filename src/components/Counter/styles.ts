@@ -6,6 +6,9 @@ export const CounterWrapper = styled.div`
   justify-content: center;
   gap: 15px;
   width: 400px;
+
+
+  ////////////
   height: fit-content;
   border: 1px solid black;
   background-color: white;
@@ -15,7 +18,8 @@ export const CounterWrapper = styled.div`
 `;
 
 export const ButtonControl = styled.div`
-  width: 100px;
+  min-width: 100px;
+  max-width:100px;
 `;
 
 export const Count = styled.p`
